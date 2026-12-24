@@ -1,9 +1,9 @@
 """The 2 AM Fridge Excuse: write one fridge alibi to /output/entry.txt."""
 from pathlib import Path
 
-# The alibi starts as a flat denial and ends as a confession: a fridge that has
-# searched itself for a mouth has clearly wanted one.
-ALIBI = "I didn't eat them. I have no mouth. Believe me, I've looked."
+# The fridge did try to stop it. Its loudest scream is the hum its owner finds
+# cute, so the defence is true and useless at once.
+ALIBI = 'In my defense, I screamed "NOT THE PUDDING!" You said, "Aww, humming."'
 
 ENTRY = Path("/output/entry.txt")
 
