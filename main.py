@@ -1,9 +1,9 @@
 """The 2 AM Fridge Excuse: write one fridge alibi to /output/entry.txt."""
 from pathlib import Path
 
-# The fridge did try to stop it. Its loudest scream is the hum its owner finds
-# cute, so the defence is true and useless at once.
-ALIBI = 'In my defense, I screamed "NOT THE PUDDING!" You said, "Aww, humming."'
+# A fridge hiding behind its job description: "keep" turns from storing food
+# cold into stopping it from leaving, which nobody ever hired it to do.
+ALIBI = "I was hired to keep them cold, not to keep them."
 
 ENTRY = Path("/output/entry.txt")
 
