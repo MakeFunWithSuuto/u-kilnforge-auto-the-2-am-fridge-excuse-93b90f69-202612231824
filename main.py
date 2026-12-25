@@ -1,9 +1,9 @@
 """The 2 AM Fridge Excuse: write one fridge alibi to /output/entry.txt."""
 from pathlib import Path
 
-# A fridge hiding behind its job description: "keep" turns from storing food
-# cold into stopping it from leaving, which nobody ever hired it to do.
-ALIBI = "I was hired to keep them cold, not to keep them."
+# A smart fridge pleading biometric helplessness: Face ID cleared the 2 AM
+# snack thief, so the fridge shifts blame with a deadpan visual roast.
+ALIBI = "In my defense, Face ID approved the 2 AM crying raccoon in sweatpants."
 
 ENTRY = Path("/output/entry.txt")
 
